@@ -33,19 +33,16 @@
 
 ### 🚀 Hosted Projects
 
-<table width="100%" align="center">
+<table width="100%" align="center" cellspacing="0" cellpadding="0">
   <tr>
     <td width="33%" align="center">
-      <strong>Portfolio</strong><br><br>
-      <a href="https://my-portfolio-mu-seven-89.vercel.app/">Visit Portfolio</a>
+      <strong>Portfolio</strong> - <a href="https://my-portfolio-mu-seven-89.vercel.app/">Visit Portfolio</a>
     </td>
     <td width="33%" align="center">
-      <strong>Budget Buddy</strong><br><br>
-      <a href="https://budget-buddy-ruddy-eight.vercel.app/login">Open Budget Buddy</a>
+      <strong>Budget Buddy</strong> - <a href="https://budget-buddy-ruddy-eight.vercel.app/login">Open Budget Buddy</a>
     </td>
     <td width="34%" align="center">
-      <strong>Research AI Agent</strong><br><br>
-      <a href="https://research-ai-by-omj.streamlit.app/">Try Research AI Agent</a>
+      <strong>Research AI Agent</strong> - <a href="https://research-ai-by-omj.streamlit.app/">Try Research AI Agent</a>
     </td>
   </tr>
 </table>
