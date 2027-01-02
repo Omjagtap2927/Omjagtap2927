@@ -31,6 +31,16 @@
 
 ---
 
+### 🚀 Hosted Projects
+
+| Project | Live Demo |
+| --- | --- |
+| **Portfolio** | [Visit Portfolio](https://my-portfolio-mu-seven-89.vercel.app/) |
+| **Budget Buddy** | [Open Budget Buddy](https://budget-buddy-ruddy-eight.vercel.app/login) |
+| **Research AI Agent** | [Try Research AI Agent](https://research-ai-by-omj.streamlit.app/) |
+
+---
+
 ### 💻 Known Programming Languages *(Click to view Javatpoint / Tpoint Tech Tutorials)*
 
 #### 🧠 Programming Languages
